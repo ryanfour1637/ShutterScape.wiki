@@ -38,7 +38,7 @@
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
-## ShutterScape
+## Photos
 
 ### Create Photo
 
@@ -66,9 +66,10 @@
     * I can click "Edit" to make permanent changes to photos I have posted.
       * So that I can fix any errors I make in my photos.
 
-### Deleting FauxTweets
+### Deleting Photos
 
 * As a logged in user, I want to be able to delete my photos by clicking a Delete button associated with the photo anywhere that photo appears.
   * When I'm on the `/photo`, `/photos/:id`, or `/users/:id/photos` pages:
     * I can click "Delete" to permanently delete a photo I have posted.
       * So that when I realize I shouldn't have publicly posted something, I can easily remove it.
+
