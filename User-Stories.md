@@ -38,7 +38,7 @@
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
-## Photos
+## Posts
 
 ### Create Photo
 
@@ -72,4 +72,73 @@
   * When I'm on the `/photo`, `/photos/:id`, or `/users/:id/photos` pages:
     * I can click "Delete" to permanently delete a photo I have posted.
       * So that when I realize I shouldn't have publicly posted something, I can easily remove it.
+
+## Comment 
+
+### Create Comment
+
+* As a logged in user, I want to be able to post new comments on somebody else's posts.
+  * When I'm on the `/photos/:id` page:
+    * I can write and submit a new comment.
+      * So that I can share my thoughts with other people.
+
+### Viewing Comments
+
+* As a logged in _or_ logged out user, I want to be able to view a specific comments.
+  * When I'm on the `/photo/:id` page:
+    * I can view the content of the photo, as well as the associated Comments.
+      * So that I can read and interact with my friends photos, and add my own thoughts and memes in the comments.
+
+### Updating comment
+
+* As a logged in user, I want to be able to edit my comments by clicking an Edit button associated with the comment.
+  * When I'm on the `/photo/:id` page:
+    * I can click "Edit" to make permanent changes to comment I have posted.
+      * So that I can fix any errors I make in my comments.
+
+### Deleting Photos
+
+* As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the comment.
+  * When I'm on the `/photos/:id`, page:
+    * I can click "Delete" to permanently delete a comment I have posted.
+      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+
+## Albums 
+
+### Create Album
+
+* As a logged in user, I want to be able to create a new album.
+  * When I'm on the `/user/:id` page:
+    * I can  create new albums and add/remove photos.
+      * So that I can share my photos with other people.
+
+### Viewing Albums
+
+* As a logged in _or_ logged out user, I want to be able to view a users album.
+  * When I'm on the `/user/:id` page:
+    * I can view all albums on a user's profile..
+      * So that I can read and interact with my friends photos, and add my own thoughts and memes in the comments.
+
+
+### Deleting Albums
+
+* As a logged in user, I want to be able to delete my album by clicking a Delete button associated with the album.
+  * When I'm on the `/user/:id`, page:
+    * I can click "Delete" to permanently delete an album I have posted along with corresponding images.
+      * So that when I realize I shouldn't have publicly posted an album, I can easily remove it.
+
+## Favorites 
+
+### Viewing Favorites
+
+* As a logged in user, I want to be able to see all photos I have favorited.
+
+### Add to favorites 
+
+*As a logged in user, I should be able to favorite photos.
+
+### Unfavorite 
+
+*As a logged in user, I should be able to unfavorite photos.
+
 
