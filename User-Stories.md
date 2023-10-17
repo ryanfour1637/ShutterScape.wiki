@@ -35,14 +35,14 @@
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
+    * I can log out of my account and be redirected to a page displaying posts.
       * So that I can easily log out to keep my information secure.
 
 ## Posts
 
 ### Create Photo
 
-* As a logged in user, I want to be able to post new FauxTweets.
+* As a logged in user, I want to be able to post new photos.
   * When I'm on the `/new-photo` page:
     * I can write and submit a new photo.
       * So that I can share my photos with my friends.
